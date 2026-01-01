@@ -1,3 +1,5 @@
+
+<<<<<<< HEAD
 ## Stock Trend Prediction (Streamlit)
 
 A simple Streamlit app that downloads historical stock data with `yfinance`, visualizes moving averages, and loads a pre-trained model (`keras_model.h5`) to plot predicted vs original prices.
@@ -30,3 +32,6 @@ See `requirements.txt`. Key libraries: `streamlit`, `yfinance`, `pandas`, `numpy
 - If `keras` import issues occur, use `tensorflow.keras` in `app.py` or ensure both `tensorflow` and `keras` are installed.
 
 
+=======
+# Stock-Prediction
+>>>>>>> 27a74b9a3fcb621b593e35c1c7b6cd1d233569a4
